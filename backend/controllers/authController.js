@@ -5,6 +5,7 @@ import Configuracion from '../models/configuracion.js';
 import crypto from 'crypto';
 import { sendReminderEmail, buildResetPasswordHtml } from '../services/reminderMailer.js';
 
+"Hola"
 export const register = async (req, res) => {
     try {
         const { nombre, email, password, rol } = req.body;
